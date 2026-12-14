@@ -9,6 +9,8 @@ public with sharing class Box {
     private final BoxClient client;
     /** The `ai` resource manager. */
     public final BoxAi ai;
+    /** The `aiSessions` resource manager. */
+    public final BoxAiSessions aiSessions;
     /** The `aiStudio` resource manager. */
     public final BoxAiStudio aiStudio;
     /** The `appItemAssociations` resource manager. */
@@ -187,6 +189,7 @@ public with sharing class Box {
     public Box(BoxClient client) {
         this.client = client;
         this.ai = new BoxAi(client);
+        this.aiSessions = new BoxAiSessions(client);
         this.aiStudio = new BoxAiStudio(client);
         this.appItemAssociations = new BoxAppItemAssociations(client);
         this.archives = new BoxArchives(client);

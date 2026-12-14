@@ -7,6 +7,11 @@ private class BoxModelWireTest5 {
     @isTest
     static void exercisesModelWireHooks() {
         Test.startTest();
+        QueryRequestBody.normalizeKeys(null);
+        QueryRequestBody.normalizeKeys(new Map<String, Object>{ 'limit' => 'x' });
+        QueryRequestBody.denormalizeKeys(new Map<String, Object>{ 'limit_r' => 'x' });
+        QueryRequestBody.deserialize(null);
+        QueryRequestBody.deserialize(new Map<String, Object>{ 'query' => new Map<String, Object>() });
         QueryResultEntry.deserialize(null);
         QueryResultEntry.deserialize(new Map<String, Object>{ '__extra_probe__' => 'x' });
         QueryResults.normalizeKeys(null);

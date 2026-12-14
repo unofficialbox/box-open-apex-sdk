@@ -10,6 +10,9 @@ docs/ai/createExtractStructured.md
 docs/ai/createTextGen.md
 docs/ai/extract.md
 docs/ai/getAgentDefault.md
+docs/ai_sessions/README.md
+docs/ai_sessions/delete_r.md
+docs/ai_sessions/list_r.md
 docs/ai_studio/README.md
 docs/ai_studio/createAiAgents.md
 docs/ai_studio/deleteAiAgent.md
@@ -603,6 +606,14 @@ force-app/main/default/classes/AiResponse.cls
 force-app/main/default/classes/AiResponse.cls-meta.xml
 force-app/main/default/classes/AiResponseFull.cls
 force-app/main/default/classes/AiResponseFull.cls-meta.xml
+force-app/main/default/classes/AiSession.cls
+force-app/main/default/classes/AiSession.cls-meta.xml
+force-app/main/default/classes/AiSessionSource.cls
+force-app/main/default/classes/AiSessionSource.cls-meta.xml
+force-app/main/default/classes/AiSessionType.cls
+force-app/main/default/classes/AiSessionType.cls-meta.xml
+force-app/main/default/classes/AiSessions.cls
+force-app/main/default/classes/AiSessions.cls-meta.xml
 force-app/main/default/classes/AiSingleAgentResponse.cls
 force-app/main/default/classes/AiSingleAgentResponse.cls-meta.xml
 force-app/main/default/classes/AiSingleAgentResponseFull.cls
@@ -697,6 +708,10 @@ force-app/main/default/classes/Box.cls
 force-app/main/default/classes/Box.cls-meta.xml
 force-app/main/default/classes/BoxAi.cls
 force-app/main/default/classes/BoxAi.cls-meta.xml
+force-app/main/default/classes/BoxAiSessions.cls
+force-app/main/default/classes/BoxAiSessions.cls-meta.xml
+force-app/main/default/classes/BoxAiSessionsTest.cls
+force-app/main/default/classes/BoxAiSessionsTest.cls-meta.xml
 force-app/main/default/classes/BoxAiStudio.cls
 force-app/main/default/classes/BoxAiStudio.cls-meta.xml
 force-app/main/default/classes/BoxAiStudioTest.cls
@@ -1649,6 +1664,8 @@ force-app/main/default/classes/GenericSource.cls
 force-app/main/default/classes/GenericSource.cls-meta.xml
 force-app/main/default/classes/GetAgentDefaultMode.cls
 force-app/main/default/classes/GetAgentDefaultMode.cls-meta.xml
+force-app/main/default/classes/GetAiSessionsSort.cls
+force-app/main/default/classes/GetAiSessionsSort.cls-meta.xml
 force-app/main/default/classes/GetAuthorizeResponseType.cls
 force-app/main/default/classes/GetAuthorizeResponseType.cls-meta.xml
 force-app/main/default/classes/GetCollaborationsStatus.cls

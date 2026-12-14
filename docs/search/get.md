@@ -37,7 +37,7 @@ Box client = new Box(myBoxClient); // myBoxClient implements BoxClient
 | `includeRecentSharedLinks` | query | `Boolean` | no |
 | `fields` | query | `List<String>` | no |
 | `offset` | query | `Long` | no |
-| `deletedUserIds` | query | `List<String>` | no |
+| `deleterUserIds` | query | `List<String>` | no |
 | `deletedAtRange` | query | `List<String>` | no |
 
 ## Returns

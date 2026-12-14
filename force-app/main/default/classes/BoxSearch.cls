@@ -55,11 +55,11 @@ public with sharing class BoxSearch {
      * @param includeRecentSharedLinks query parameter, optional
      * @param fields query parameter, optional
      * @param offset query parameter, optional
-     * @param deletedUserIds query parameter, optional
+     * @param deleterUserIds query parameter, optional
      * @param deletedAtRange query parameter, optional
      * @return `Object`
      */
-    public Object get(String query, String scope, List<String> fileExtensions, List<String> createdAtRange, List<String> updatedAtRange, List<Long> sizeRange, List<String> ownerUserIds, List<String> recentUpdaterUserIds, List<String> ancestorFolderIds, List<String> contentTypes, String type, String trashContent, List<MetadataFilter> mdfilters, String sort_r, String direction, Long limit_r, Boolean includeRecentSharedLinks, List<String> fields, Long offset, List<String> deletedUserIds, List<String> deletedAtRange) {
+    public Object get(String query, String scope, List<String> fileExtensions, List<String> createdAtRange, List<String> updatedAtRange, List<Long> sizeRange, List<String> ownerUserIds, List<String> recentUpdaterUserIds, List<String> ancestorFolderIds, List<String> contentTypes, String type, String trashContent, List<MetadataFilter> mdfilters, String sort_r, String direction, Long limit_r, Boolean includeRecentSharedLinks, List<String> fields, Long offset, List<String> deleterUserIds, List<String> deletedAtRange) {
         BoxRequest request = new BoxRequest();
         request.method = 'GET';
         request.baseUrl = 'api';
@@ -83,7 +83,7 @@ public with sharing class BoxSearch {
         if (includeRecentSharedLinks != null) request.query.put('include_recent_shared_links', String.valueOf(includeRecentSharedLinks));
         if (fields != null) request.query.put('fields', String.valueOf(fields));
         if (offset != null) request.query.put('offset', String.valueOf(offset));
-        if (deletedUserIds != null) request.query.put('deleted_user_ids', String.valueOf(deletedUserIds));
+        if (deleterUserIds != null) request.query.put('deleter_user_ids', String.valueOf(deleterUserIds));
         if (deletedAtRange != null) request.query.put('deleted_at_range', String.valueOf(deletedAtRange));
         BoxResponse response = client.send(request);
         Object parsed = JSON.deserializeUntyped(response.body);

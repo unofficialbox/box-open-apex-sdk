@@ -14,6 +14,7 @@ Box client = new Box(myBoxClient);
 | Manager | Endpoints |
 |---|---|
 | [`ai`](ai/README.md) | 5 |
+| [`ai_sessions`](ai_sessions/README.md) | 2 |
 | [`ai_studio`](ai_studio/README.md) | 5 |
 | [`app_item_associations`](app_item_associations/README.md) | 2 |
 | [`archives`](archives/README.md) | 4 |

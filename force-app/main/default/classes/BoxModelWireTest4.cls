@@ -142,6 +142,9 @@ private class BoxModelWireTest4 {
         EnterpriseConfigurationUserSetti_a6bf382.normalizeKeys(null);
         EnterpriseConfigurationUserSetti_a6bf382.normalizeKeys(new Map<String, Object>{ 'value' => 'x' });
         EnterpriseConfigurationUserSetti_a6bf382.denormalizeKeys(new Map<String, Object>{ 'value_r' => 'x' });
+        AiSessions.normalizeKeys(null);
+        AiSessions.normalizeKeys(new Map<String, Object>{ 'limit' => 'x' });
+        AiSessions.denormalizeKeys(new Map<String, Object>{ 'limit_r' => 'x' });
         AutomateWorkflows.normalizeKeys(null);
         AutomateWorkflows.normalizeKeys(new Map<String, Object>{ 'limit' => 'x' });
         AutomateWorkflows.denormalizeKeys(new Map<String, Object>{ 'limit_r' => 'x' });
@@ -175,11 +178,6 @@ private class BoxModelWireTest4 {
         DocumentSplits.deserialize(new Map<String, Object>{ 'entries' => new List<Object>{ new Map<String, Object>() } });
         QueryInsightsRequestBody.deserialize(null);
         QueryInsightsRequestBody.deserialize(new Map<String, Object>{ 'query' => new Map<String, Object>() });
-        QueryRequestBody.normalizeKeys(null);
-        QueryRequestBody.normalizeKeys(new Map<String, Object>{ 'limit' => 'x' });
-        QueryRequestBody.denormalizeKeys(new Map<String, Object>{ 'limit_r' => 'x' });
-        QueryRequestBody.deserialize(null);
-        QueryRequestBody.deserialize(new Map<String, Object>{ 'query' => new Map<String, Object>() });
         Test.stopTest();
         System.assert(true, 'every wire static executed without error');
     }
