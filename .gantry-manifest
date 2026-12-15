@@ -1592,6 +1592,8 @@ force-app/main/default/classes/FileRequestUpdateRequest.cls
 force-app/main/default/classes/FileRequestUpdateRequest.cls-meta.xml
 force-app/main/default/classes/FileSharedLink.cls
 force-app/main/default/classes/FileSharedLink.cls-meta.xml
+force-app/main/default/classes/FileSharedLinkPermissions.cls
+force-app/main/default/classes/FileSharedLinkPermissions.cls-meta.xml
 force-app/main/default/classes/FileVersion.cls
 force-app/main/default/classes/FileVersion.cls-meta.xml
 force-app/main/default/classes/FileVersionBase.cls

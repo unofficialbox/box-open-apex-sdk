@@ -14,7 +14,7 @@ public class FileSharedLink {
     public String effective_permission; // wire: effective_permission
     public Datetime unshared_at; // wire: unshared_at
     public Boolean is_password_enabled; // wire: is_password_enabled
-    public SharedLinkPermissions permissions; // wire: permissions
+    public FileSharedLinkPermissions permissions; // wire: permissions
     public Long download_count; // wire: download_count
     public Long preview_count; // wire: preview_count
     public SharedLinkOneTimePasscode one_time_passcode; // wire: one_time_passcode
